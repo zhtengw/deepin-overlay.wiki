@@ -1,16 +1,14 @@
 ### Setting the Profile, USE flags, KEYWORDS
-First enable testing architectures. 
-
+First enable testing architectures.  
 Setting **ACCEPT_KEYWORDS="~amd64"** in **/etc/portage/make.conf** (or **ACCEPT_KEYWORDS="~x86"** if your architecture is x86).
 
-Then set your system to use the proper profile and USE flags.
+Then set your system to use the proper profile and USE flags, it should be different on **OpenRC** and **Systemd**: 
 #### For OpenRC user:
 Using the basic "desktop" profile
 
      # eselect profile set default/linux/amd64/17.0/desktop
      
-Add "**elogind**" USE flag in **/etc/portage/make.conf**, it's also recommended to disable support for other session trackers to avoid conflicts:
-
+Add "**elogind**" USE flag in **/etc/portage/make.conf**, it's also recommended to disable support for other session trackers to avoid conflicts:  
 ***/etc/portage/make.conf***
 ```
 USE="elogind -consolekit -systemd"
@@ -21,7 +19,6 @@ Using the "systemd" profile
      # eselect profile set default/linux/amd64/17.0/systemd
      
 Add "**X**" USE flag in **/etc/portage/make.conf**.
-
 ### Updating System
 After setting, remerge @world to make the changes take effect: 
 
@@ -32,10 +29,8 @@ After setting, remerge @world to make the changes take effect:
      # emerge --ask --verbose --keep-going dde-base/dde-meta
 
 ### Configuring and Running DDE
-Assuming that you have setup X11 properly, now going to configure DDE.
-
-Configuring lightdm greeter: 
-
+Assuming that you have setup X11 properly, now going to configure DDE.  
+#### Configuring lightdm greeter:   
 There are two greeter we can choose -- **lightdm-gtk-greeter** and **lightdm-deepin-greeter**. But **lightdm-deepin-greeter** runs abnormally without systemd, so we use lightdm-gtk-greeter by default.
 
 ***/etc/lightdm/lightdm.conf***
@@ -43,6 +38,7 @@ There are two greeter we can choose -- **lightdm-gtk-greeter** and **lightdm-dee
 greeter-session=lightdm-gtk-greeter
 ```
 
+Then it's different to setup default services on **OpenRC** and **Systemd**:
 #### For OpenRC user:
 Emerging **x11-apps/xdm** and Changing the **DISPLAYMANGER** value in the xdm configuration file to use **lightdm**.
 
