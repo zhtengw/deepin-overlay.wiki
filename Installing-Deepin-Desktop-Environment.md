@@ -20,11 +20,28 @@ Using the "systemd" profile
      
 Add "**X**" USE flag in **/etc/portage/make.conf**.
 ### Updating System
-After setting, remerge @world to make the changes take effect: 
+After setting, ensure everything is up-to-date and remerge @world to make the changes take effect: 
 
+     # emerge --sync 
      # emerge --deep --with-bdeps=y --changed-use --update --ask --verbose @world 
 
 ### Emerging Deepin Desktop Environment
+Set DDE USE flags, as describe below:
+
+| USE flag   | Default | Description                                         |
+|------------|---------|-----------------------------------------------------|
+| elogind    |         | Use sys-auth/elogind to make DDE runs under OpenRC  |
+| grub       |         | Install Deepin themes for sys-boot/grub             |
+| kwin       |         | Use the WM based on kwin                            |
+| manual     |         | Install dde-extra/dde-help User Manual              |
+| multimedia |         | Install Deepin multimedia suite                     |
+| mutter     |         | Use the WM based on mutter                          |
+| policykit  | Yes     | Enable PolicyKit authentication support             |
+| systemd    |         | Run with Systemd                                    |
+| terminal   | Yes     | Install dde-extra/deepin-terminal Terminal Emulator |
+| turbo      |         | Enable DTK Apps Turbo by dde-extra/deepin-turbo     |
+
+Then emerge DDE:
 
      # emerge --ask --verbose --keep-going dde-base/dde-meta
 
