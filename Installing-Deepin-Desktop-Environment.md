@@ -48,7 +48,7 @@ Then emerge DDE:
 ### Configuring and Running DDE
 Assuming that you have setup X11 properly, now going to configure DDE.  
 #### Configuring lightdm greeter:   
-There are two greeter we can choose -- **lightdm-gtk-greeter** and **lightdm-deepin-greeter**. But **lightdm-deepin-greeter** runs abnormally without systemd, so we use lightdm-gtk-greeter by default.
+There are two greeter we can choose -- **lightdm-gtk-greeter** and **lightdm-deepin-greeter**. But **lightdm-deepin-greeter** runs abnormally without systemd, so we use **lightdm-gtk-greeter** by default.
 
 ***/etc/lightdm/lightdm.conf***
 ```
