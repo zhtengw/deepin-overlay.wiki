@@ -26,7 +26,7 @@ After setting, ensure everything is up-to-date and remerge @world to make the ch
      # emerge --deep --with-bdeps=y --changed-use --update --ask --verbose @world 
 
 ### Emerging Deepin Desktop Environment
-Set DDE USE flags, as describe below:
+Set proper USE flags for dde-base/dde-meta, as describe below:
 
 | USE flag   | Default | Description                                         |
 |------------|---------|-----------------------------------------------------|
