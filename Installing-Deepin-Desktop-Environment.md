@@ -65,7 +65,7 @@ Then adding one and setting password. For instance, to create a user called **at
      Re-enter password: (Re-enter the password to verify)
 
 
-After that, we are going to setup default services, it's different on **OpenRC** and **Systemd**:
+After that, we are going to set up default services, it's different on **OpenRC** and **Systemd**:
 #### For OpenRC user:
 Emerging **x11-apps/xdm** and Changing the **DISPLAYMANGER** value in the xdm configuration file to use **lightdm**.
 
