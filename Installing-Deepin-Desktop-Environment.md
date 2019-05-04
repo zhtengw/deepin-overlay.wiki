@@ -1,5 +1,5 @@
 ### Setting the Profile, USE flags, KEYWORDS
-First enable testing architectures.  
+First, highly recommend to enable testing keyword.  
 Setting **ACCEPT_KEYWORDS="~amd64"** in **/etc/portage/make.conf** (or **ACCEPT_KEYWORDS="~x86"** if your architecture is x86).
 
 Then set your system to use the proper profile and USE flags, it should be different on **OpenRC** and **Systemd**: 
@@ -48,14 +48,24 @@ Then emerge DDE:
 ### Configuring and Running DDE
 Assuming that you have setup X11 properly, now going to configure DDE.  
 #### Configuring lightdm greeter:   
-There are two greeter we can choose -- **lightdm-gtk-greeter** and **lightdm-deepin-greeter**. But **lightdm-deepin-greeter** runs abnormally without systemd, so we use **lightdm-gtk-greeter** by default.
+There are two greeter we can choose -- **lightdm-gtk-greeter** and **lightdm-deepin-greeter**. But **lightdm-deepin-greeter** cannot run without any normal user, so we use **lightdm-gtk-greeter** by default.
 
 ***/etc/lightdm/lightdm.conf***
 ```
 greeter-session=lightdm-gtk-greeter
 ```
 
-Then it's different to setup default services on **OpenRC** and **Systemd**:
+#### Optional: adding a normal user
+If there is no any normal loginable user in your system, **lightdm-deepin-greeter** won’t work.   
+Then adding one and setting password. For instance, to create a user called **aten** who is member of the wheel, users, and audio groups:
+     
+     # useradd -m -G users,wheel,audio -s /bin/bash aten
+     # passwd aten
+     Password: (Enter the password for aten)
+     Re-enter password: (Re-enter the password to verify)
+
+
+After that, we are going to setup default services, it's different on **OpenRC** and **Systemd**:
 #### For OpenRC user:
 Emerging **x11-apps/xdm** and Changing the **DISPLAYMANGER** value in the xdm configuration file to use **lightdm**.
 
