@@ -1,4 +1,4 @@
-### Setting the Profile, USE flags, KEYWORDS
+* Setting the Profile, USE flags, KEYWORDS
 First, highly recommend to enable testing keyword.  
 Setting **ACCEPT_KEYWORDS="~amd64"** in **/etc/portage/make.conf** (or **ACCEPT_KEYWORDS="~x86"** if your architecture is x86).
 
