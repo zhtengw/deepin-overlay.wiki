@@ -36,6 +36,7 @@ Set proper USE flags for **dde-base/dde-meta**, as describe below:
 | manual     |         | Install dde-extra/dde-help User Manual              |
 | multimedia |         | Install Deepin multimedia suite                     |
 | mutter     |         | Use the WM based on mutter                          |
+| plymouth   |         | Install Deepin themes for sys-boot/plymouth         |
 | policykit  | Yes     | Enable PolicyKit authentication support             |
 | systemd    |         | Run with Systemd                                    |
 | terminal   | Yes     | Install dde-extra/deepin-terminal Terminal Emulator |
