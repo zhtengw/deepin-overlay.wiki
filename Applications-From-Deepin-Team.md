@@ -17,6 +17,11 @@
 | media-gfx/deepin-draw             |  A simple drawing tool                                                                                                                                                        |
 | media-gfx/deepin-image-viewer     | An image viewer supports multiple image formats                                                                                                                               |
 | media-gfx/deepin-screen-recorder  | A screen recorder tool supports saving the recorded screens as gif or mp4 format                                                                                              |
-| media-gfx/deepin-screenshot       | A versatile and easy-to-use screenshot tool                                                                                                                                   |
+| media-gfx/deepin-screenshot       | A versatile and easy-to-use screenshot tool                                                                                       |
+| mail-client/deepin-wine-foxmail   | Foxmail mail client run with deepin-wine                                                              |
 | net-im/deepin-wine-QQ             | Tencent QQ run with deepin-wine                                                                                                                                               |
-| net-im/deepin-wine-wechat         | Tencent WeChat run with deepin-wine                                                                                                                                           |
+| net-im/deepin-wine-QQ-Light       | Tencent QQ Light run with deepin-wine                                                             |
+| net-im/deepin-wine-TIM            | Tencent TIM run with deepin-wine                                                                                                                                       |
+| net-im/deepin-wine-wechat         | Tencent WeChat run with deepin-wine                                                                 |
+| net-im/deepin-wine-wechat-work    | Tencent WeChat Work run with deepin-wine                                                                                                                                      |
+| net-misc/deepin-wine-thunderspeed | Thunder Speed run with deepin-wine                                                                                                                                      |
