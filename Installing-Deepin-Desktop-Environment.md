@@ -31,6 +31,7 @@ Set proper USE flags for **dde-base/dde-meta**, as describe below:
 | USE flag   | Default | Description                                         |
 |------------|---------|-----------------------------------------------------|
 | elogind    |         | Use sys-auth/elogind to make DDE runs under OpenRC  |
+| extra      |         | Install extra applicaions developed by Deepin       |
 | grub       |         | Install Deepin themes for sys-boot/grub             |
 | kwin       |         | Use the WM based on kwin                            |
 | manual     |         | Install dde-extra/dde-help User Manual              |
@@ -53,6 +54,7 @@ There are two greeter we can choose -- **lightdm-gtk-greeter** and **lightdm-dee
 
 ***/etc/lightdm/lightdm.conf***
 ```
+[Seat:*]
 greeter-session=lightdm-gtk-greeter
 ```
 
